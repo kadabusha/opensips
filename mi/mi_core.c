@@ -970,6 +970,11 @@ static const mi_export_t mi_core_cmds[] = {
 		{EMPTY_MI_RECIPE}
 		}
 	},
+	{ "tcp_close_conn", "close a given TCP connection", 0, 0, {
+		{mi_tcp_close_conn, {"ipport", 0}},
+		{EMPTY_MI_RECIPE}
+		}
+	},
 	{ "list_tcp_conns", "list all ongoing TCP based connections", 0, 0, {
 		{mi_tcp_list_conns, {0}},
 		{EMPTY_MI_RECIPE}

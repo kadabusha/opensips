@@ -83,6 +83,7 @@
 #define F_CONN_REMOVED_WRITE	(1<<4) /*!< no longer in "main" reactor for write */
 /*!< no longer in "main" reactor for read or write */
 #define F_CONN_REMOVED			(F_CONN_REMOVED_READ|F_CONN_REMOVED_WRITE)
+#define F_CONN_FORCE_CLOSED		(1<<7) /*!< closed explicitly by admin/script */
 #define F_CONN_INIT				(1<<5) /*!< the connection was initialized */
 #define F_CONN_ASYNC_WANT_READ	(1<<6) /*!< async stream write currently needs read */
 
